@@ -8,7 +8,7 @@ from pypdf import PdfReader
 load_dotenv()
 
 st.title("🎯 Placement Prep Agent")
-
+st.caption("Your resume is sent to Google's Gemini model. Remove phone and address before uploading.")
 if "memory" not in st.session_state:
     st.session_state.memory = InMemorySaver()
     st.session_state.thread_id = str(uuid.uuid4())
